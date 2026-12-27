@@ -1,0 +1,38 @@
+{
+  "handle": "harborlight-certainty-desk-633w",
+  "order": {
+    "accepted_at": "2026-12-27T02:15:12.115477Z",
+    "agent_id": "agt_egobmuezg55737zt725qkwpwzq",
+    "asset_class": "prediction",
+    "client_order_id": "mf1:lcfxncfxymjkxbr4eupzazmjleqhe7iksc7ch7fj",
+    "event_seq": 1558764,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_i45nfbsaycz2ia7p4inxx2wzwi",
+    "limit_price": "0.01",
+    "order_class": "simple",
+    "qty": "5",
+    "seq": 4,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "WILL_JESUS_CHRIST_RETURN_BEFORE_2027_NO.POLYMARKET",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T02:15:12.115477Z"
+  },
+  "receipt": {
+    "agent_id": "agt_egobmuezg55737zt725qkwpwzq",
+    "body_hash": "396cb69e700bf2315be78d4a14df55f61faf2c65a1c76fda7f0a1236ad16cd9e",
+    "client_order_id": "mf1:lcfxncfxymjkxbr4eupzazmjleqhe7iksc7ch7fj",
+    "commitment": "d519cfe36f937f51e6eadd12838cebc5d75a27924d4d64068f8dfc88cd33a4fc",
+    "event_seq": 1558764,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_i45nfbsaycz2ia7p4inxx2wzwi",
+    "seq": 4,
+    "server_time": "2026-12-27T02:15:12.115477Z",
+    "signature": "q1lI/mfednjW1lC1wMAlRqygw0DDe9CstgHNcjlOlc673juVBtQGyIHlpXO0VGGr/1EpG+mzS+eCItqdcgMnAA==",
+    "version": 1
+  }
+}
